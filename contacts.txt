@@ -1,0 +1,8 @@
+Abhi,1234354657,bgb@gmail.com
+Rohit ,1234563578,rohith@.gmail.com
+john,9876567543,johnluca@gmail.com
+maya,8976543564,maya123@emertxe.ac.in
+lily,7658798076,lily.star123@gmail.com
+Manu David,9674536210,manud@gmail.com
+Ram K,7689098789,kram@emertxe.ac.in
+Nila M,7865434565,Nilam.knr@gmail.com
